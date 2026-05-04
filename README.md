@@ -1,4 +1,4 @@
-# 🍕 Strategy vs Template Method en Python 🎂
+#  Strategy vs Template Method en Python 
 
 ## Demostración Interactiva con Tkinter
 
@@ -6,7 +6,7 @@ Una aplicación gráfica educativa que compara dos patrones de diseño fundament
 
 ---
 
-## 📋 Historial Simulado de Iteración
+##  Historial Simulado de Iteración
 
 ### **Iteración 1: Prototipo Inicial (Falla)**
 ```
@@ -65,12 +65,12 @@ RESPUESTA:
 - Combobox funcional para seleccionar estrategias
 - Botones "Limpiar log" independientes
 
-RESULTADO FINAL: Todo funciona, es didáctico y visually clear ✅
+RESULTADO FINAL: Todo funciona, es didáctico y visually clear 
 ```
 
 ---
 
-## 🚀 Instrucciones de Ejecución
+##  Instrucciones de Ejecución
 
 ### **Requisitos**
 - Python 3.7 o superior
@@ -99,7 +99,7 @@ python strategy_template_demo.py
 
 ---
 
-## 📊 Qué Observar para Entender las Diferencias
+##  Qué Observar para Entender las Diferencias
 
 ### **Template Method (Panel Izquierdo - Azul)**
 
@@ -141,18 +141,18 @@ Arroz con Microondas: Colocar → Configurar → Calentar 5 min ✓
 
 ---
 
-## 🎯 Interacción Esperada
+##  Interacción Esperada
 
 ### **Panel Template Method (Izquierda):**
-1. Presiona **"🍕 Hacer Pizza"** → Verás los pasos ejecutarse en orden fijo
-2. Presiona **"🎂 Hacer Pastel"** → Misma estructura, ingredientes diferentes
+1. Presiona **" Hacer Pizza"** → Verás los pasos ejecutarse en orden fijo
+2. Presiona **" Hacer Pastel"** → Misma estructura, ingredientes diferentes
 3. Observa que **empaquetar siempre es igual** (del método concreto)
 
 ### **Panel Strategy (Derecha):**
-1. Selecciona **"🍳 Sartén"** en el combobox
+1. Selecciona **" Sartén"** en el combobox
 2. Selecciona **"Pollo"** como alimento
-3. Presiona **"▶️ Ejecutar Estrategia"** → Ve la cocción en sartén
-4. **Cambia a "⚡ Microondas"** en tiempo real → Presiona de nuevo → Diferente algoritmo
+3. Presiona **"Ejecutar Estrategia"** → Ve la cocción en sartén
+4. **Cambia a "Microondas"** en tiempo real → Presiona de nuevo → Diferente algoritmo
 
 ### **Comparación Visual:**
 - Template Method te **obliga** a heredar para cambiar comportamiento
@@ -160,12 +160,12 @@ Arroz con Microondas: Colocar → Configurar → Calentar 5 min ✓
 
 ---
 
-## 🏗️ Estructura del Código
+##  Estructura del Código
 
 ```
 strategy_template_demo.py
 │
-├── 📌 TEMPLATE METHOD
+├──  TEMPLATE METHOD
 │   ├── CoccionTemplate (ABC)
 │   │   ├── preparar_ingredientes() [abstracto]
 │   │   ├── cocinar() [abstracto]
@@ -175,7 +175,7 @@ strategy_template_demo.py
 │   ├── PastelTemplate
 │   └── PanTemplate
 │
-├── 🎯 STRATEGY
+├──  STRATEGY
 │   ├── EstrategiaCoccion (ABC)
 │   │   └── ejecutar() [abstracto]
 │   ├── CoccionHorno
@@ -183,7 +183,7 @@ strategy_template_demo.py
 │   ├── CoccionMicroondas
 │   └── AlimentoContext [aplica la estrategia]
 │
-└── 🖥️ INTERFAZ GRAFICA
+└──  INTERFAZ GRAFICA
     ├── AppDemoPatrones
     ├── Panel Template (Azul)
     │   ├── Botones (Pizza, Pastel, Pan)
@@ -196,7 +196,7 @@ strategy_template_demo.py
 
 ---
 
-## ✅ Comprobación
+##  Comprobación
 
 - ✓ Código funcional sin errores
 - ✓ Dos panels con colores diferenciados
@@ -210,7 +210,7 @@ strategy_template_demo.py
 
 ---
 
-## 📚 Concepto Clave: ¿Cuándo usar cada patrón?
+##  Concepto Clave: ¿Cuándo usar cada patrón?
 
 ### **Usa Template Method cuando:**
 - La estructura del algoritmo es **fija**
@@ -226,7 +226,7 @@ strategy_template_demo.py
 
 ---
 
-## 💡 Diferencia Visual Rápida
+##  Diferencia Visual Rápida
 
 ```python
 # TEMPLATE METHOD - Define estructura en clase base
@@ -247,7 +247,7 @@ class AlimentoContext:
 
 ---
 
-## 🐍 Requisitos del Sistema
+##  Requisitos del Sistema
 
 - **OS**: Windows 10+, macOS, Linux
 - **Python**: 3.7+
@@ -256,7 +256,7 @@ class AlimentoContext:
 
 ---
 
-## 🚨 Posibles Errores y Soluciones
+##  Posibles Errores y Soluciones
 
 ### **Error: `ModuleNotFoundError: No module named 'tkinter'`**
 ```bash
@@ -277,7 +277,7 @@ brew install python-tk
 
 ---
 
-## 📖 Referencias Educativas
+##  Referencias Educativas
 
 ### Template Method
 - Gang of Four - Design Patterns
@@ -291,7 +291,7 @@ brew install python-tk
 
 ---
 
-## 📝 Notas de Desarrollo
+##  Notas de Desarrollo
 
 - El código usa threading para evitar bloqueos en la GUI
 - Los timestamps se generan con `datetime.now().strftime("%H:%M:%S")`
@@ -300,7 +300,7 @@ brew install python-tk
 
 ---
 
-## 🎓 Conclusión
+##  Conclusión
 
 Esta aplicación es una herramienta educativa perfecta para entender:
 - Cómo **Template Method** controla el flujo de un algoritmo mediante herencia
